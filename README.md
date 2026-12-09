@@ -1,4 +1,4 @@
-<h1 align="center">ghsync-gui</h1>
+<h1 align="center">ghsync</h1>
 
 <p align="center">Back up GitHub repositories with a single click. Supports both light and dark modes.<p>
 
